@@ -1,0 +1,1 @@
+# soundcore-r60i-nc-ar-static
